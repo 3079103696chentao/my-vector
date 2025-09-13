@@ -1,0 +1,45 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\c\u002B\u002B\u9AD8\u7EA7\\my vector\\my vector\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5A892ABC-12F1-4343-AC00-A3372EA7C8F0}|my vector\\my vector.vcxproj|D:\\c\u002B\u002B\u9AD8\u7EA7\\my vector\\my vector\\my vector\\my vector.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{5A892ABC-12F1-4343-AC00-A3372EA7C8F0}|my vector\\my vector.vcxproj|solutionrelative:my vector\\my vector.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "my vector.cpp",
+              "DocumentMoniker": "D:\\c\u002B\u002B\u9AD8\u7EA7\\my vector\\my vector\\my vector\\my vector.cpp",
+              "RelativeDocumentMoniker": "my vector\\my vector.cpp",
+              "ToolTip": "D:\\c\u002B\u002B\u9AD8\u7EA7\\my vector\\my vector\\my vector\\my vector.cpp",
+              "RelativeToolTip": "my vector\\my vector.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAN8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-09-13T15:53:19.295Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
